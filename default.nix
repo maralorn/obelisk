@@ -13,8 +13,6 @@ let
   inherit (reflex-platform) hackGet nixpkgs;
   pkgs = nixpkgs;
 
-  inherit (import dep/gitignore.nix { inherit (nixpkgs) lib; }) gitignoreSource;
-
   getReflexPlatform = { system, enableLibraryProfiling ? profiling }: reflex-platform-func {
     inherit iosSdkVersion config system enableLibraryProfiling;
 
